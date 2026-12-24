@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dolmush</title>
+<meta name="description" content="Brake to squash your passengers forward, squeeze one more in, cash out before the minibus bursts. Free, right in the browser.">
+<meta name="theme-color" content="#fcc65f">
+<meta property="og:title" content="Dolmush">
+<meta property="og:description" content="Frene bas, sıkışsınlar. Bir kişi daha sığar! · One more always fits!">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://veysiabay.github.io/dolmush/">
+<meta property="og:image" content="https://veysiabay.github.io/dolmush/assets/share.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preload" as="image" href="assets/cover.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage"></div>
+<div id="cover"></div>
+<div id="fx"></div>
+<main>
+  <section id="menu" class="view">
+    <div class="bar"><span class="chip">🪙 <b id="purse"></b></span><span class="grow"></span><button class="ico snd" data-a="sound" aria-label="♪"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="m" d="m16 9 6 6m0-6-6 6"/></svg></button></div>
+    <h1>Dolmush</h1><p class="tag" id="best"></p><span class="grow"></span>
+    <p id="mission"><small data-t="mission"></small><span id="mtext"></span><b>🪙 <i id="mwin"></i></b></p>
+    <button class="btn big" data-a="play" data-t="play"></button>
+    <button class="btn b2" data-a="daily"><span data-t="daily"></span> <b id="dbest"></b></button>
+    <div class="row"><button class="btn b2" data-a="garage" data-t="garage"></button><button class="btn b2" data-a="album" data-t="album"></button></div>
+    <footer><a id="get" href="https://github.com/veysiabay/dolmush/releases/latest/download/Dolmush.apk" data-t="get" hidden></a><button id="choice" data-a="choice" data-t="choice" hidden></button><a href="privacy.html" data-t="priv"></a></footer>
+  </section>
+  <section id="garage" class="view mid" hidden><div class="card"><h2 data-t="garage"></h2><span class="chip">🪙 <b id="gpurse"></b></span><div id="buses"></div><button class="lnk" data-a="back" data-t="back"></button></div></section>
+  <section id="album" class="view mid" hidden><div class="card"><h2 data-t="album"></h2><span class="chip" id="fcount"></span><div id="folk"></div><button class="lnk" data-a="back" data-t="back"></button></div></section>
+  <section id="hud" class="view" hidden>
+    <div class="bar" dir="ltr"><span class="chip big">🪙 <b id="pot"></b> <em id="mult"></em></span><span class="grow"></span><span class="chip" id="hp"></span><button class="ico" data-a="pause" aria-label="II"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button></div>
+    <div class="bar" dir="ltr"><span class="chip">👥 <b id="num"></b></span><div id="gauge"><i></i></div><span class="chip"><b id="far"></b> · 🙋 <b id="line"></b></span></div>
+    <p id="hint" hidden></p><span class="grow"></span><button id="cash" class="btn b3 big" data-a="cash" hidden><span data-t="cash"></span> 🪙 <b id="cashn"></b></button>
+  </section>
+  <section id="burst" class="view mid" hidden><div class="card"><h2 data-t="lost"></h2><img id="bshot" alt=""><p class="sum">🪙 <b id="bpot"></b></p><button id="rad" class="btn b3" data-a="revad" data-t="revad"></button><button id="rcoin" class="btn" data-a="revcoin"><span data-t="revcoin"></span> 🪙 <b id="rprice"></b></button><button id="keep" class="lnk" data-a="give"></button></div></section>
+  <section id="end" class="view mid" hidden><div class="card"><h2 id="etitle"></h2><img id="shot" alt=""><p class="sum">🪙 <b id="ewon"></b></p><p id="einfo"></p><p id="erec" class="badge"></p><p id="emis" class="badge"></p><button id="x2" class="btn b3" data-a="twice" data-t="twice"></button><button class="btn" data-a="again" data-t="again"></button><div class="row"><button class="btn b2" data-a="share" data-t="share"></button><button class="btn b2" data-a="menu" data-t="menu"></button></div></div></section>
+  <div id="pause" class="mid" hidden><div class="card"><h2 data-t="pause"></h2><button class="btn" data-a="resume" data-t="resume"></button><button class="btn b2 snd" data-a="sound" aria-label="♪"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="m" d="m16 9 6 6m0-6-6 6"/></svg></button><button class="lnk" data-a="quit" data-t="quit"></button></div></div>
+</main>
+<div id="toast" role="status" hidden></div>
+<script src="game.js"></script>
+</body>
+</html>
